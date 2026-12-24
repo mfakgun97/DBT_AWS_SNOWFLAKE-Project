@@ -4,6 +4,9 @@
 
 This project builds an end-to-end data pipeline for Airbnb data (listings, bookings, hosts). Raw data is securely stored in AWS S3, loaded into Snowflake, and then cleaned and transformed using dbt (data build tool) following a **medallion architecture** (Bronze → Silver → Gold).
 
+PS: this project is made by following a YouTube tutorial
+Credits: Ansh Lamba Youtube
+
 ## ⚙️ Tech Stack
 
 - **AWS S3** — data lake storing raw CSV files (bookings, listings, hosts). Access is secured through **IAM (Identity and Access Management)** policies, ensuring only authorized, scoped access to the bucket.
